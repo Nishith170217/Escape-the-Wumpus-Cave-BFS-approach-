@@ -1,0 +1,17 @@
+push west
+push west
+push west
+walk east
+walk west
+push south
+walk west
+shoot south
+walk south
+walk south
+unlock west
+walk west
+push west
+push west
+walk south
+walk south
+walk south

@@ -1,0 +1,6 @@
+push east
+walk east
+jump south
+jump south
+walk east
+jump south
