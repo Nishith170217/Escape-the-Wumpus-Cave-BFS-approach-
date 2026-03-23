@@ -1,0 +1,8 @@
+push north
+push north
+push north
+unlock west
+walk west
+walk west
+walk west
+walk west

@@ -1,0 +1,15 @@
+walk west
+walk east
+unlock east
+walk east
+walk east
+walk south
+walk north
+walk west
+walk west
+walk west
+unlock west
+walk west
+unlock west
+walk west
+walk west

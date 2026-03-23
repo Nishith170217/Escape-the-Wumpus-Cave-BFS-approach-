@@ -1,0 +1,9 @@
+walk west
+jump south
+jump west
+walk north
+walk west
+jump west
+jump south
+jump south
+jump south

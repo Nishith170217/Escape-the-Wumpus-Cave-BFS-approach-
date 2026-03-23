@@ -1,0 +1,13 @@
+walk east
+push north
+push north
+walk east
+walk east
+push east
+push south
+push south
+push south
+push east
+walk south
+walk south
+walk south
