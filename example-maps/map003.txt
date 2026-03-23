@@ -1,0 +1,8 @@
+ XX  X  X X 
+X XX  XX  X 
+ XX XX    X 
+XXXS   XXXX 
+XX XX X  XXX
+XXXXX   XXXX
+XXX X  XXXXX
+X XX XXXXXXX
